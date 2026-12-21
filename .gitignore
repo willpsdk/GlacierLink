@@ -1,0 +1,7 @@
+# The launcher goes on the Releases page, never in the repository.
+*.exe
+*.zip
+*.dll
+*.dat
+*.log
+*.ini
